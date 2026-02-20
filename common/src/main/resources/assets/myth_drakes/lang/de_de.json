@@ -1,0 +1,11 @@
+{
+  "category.myth_drakes": "Mythische Mobs: Drakes",
+  "entity.myth_drakes.drake": "Drake",
+  "item.myth_drakes.drake_spawn_egg": "Drake Spawn Ei",
+  "sound.myth_drakes.drake_roar": "Drake roar",
+  "sound.myth_drakes.drake_death": "Drake death",
+  "config.screen.myth_drakes": "Mythische Mobs: Drakes Optionen",
+  "config.myth_drakes.option.drakeHealth": "Drake Leben",
+  "config.myth_drakes.option.drakeAttackDamage": "Drake Angriffsschaden",
+  "config.myth_drakes.option.drakeSpawnWeight": "Drake Spawn Gewicht"
+}

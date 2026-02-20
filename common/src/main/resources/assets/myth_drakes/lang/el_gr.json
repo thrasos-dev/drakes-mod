@@ -1,0 +1,11 @@
+{
+  "category.myth_drakes": "Mobs of Mythology: Drakes",
+  "entity.myth_drakes.drake": "Δράκος",
+  "item.myth_drakes.drake_spawn_egg": "Αυγό Γέννησης Δράκου",
+  "sound.myth_drakes.drake_roar": "Drake roar",
+  "sound.myth_drakes.drake_death": "Drake death",
+  "config.screen.myth_drakes": "Ρυθμίσεις Mobs of Mythology: Drakes",
+  "config.myth_drakes.option.drakeHealth": "Ζωή Δράκου",
+  "config.myth_drakes.option.drakeAttackDamage": "Δύναμη Δράκου",
+  "config.myth_drakes.option.drakeSpawnWeight": "Ρυθμός Γέννησης Δράκου"
+}

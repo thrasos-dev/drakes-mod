@@ -1,0 +1,19 @@
+{
+  "drake_roar": {
+    "subtitle": "sound.myth_drakes.drake_roar",
+    "sounds": [
+      "myth_drakes:entity/drake/roar_1",
+      "myth_drakes:entity/drake/roar_2",
+      "myth_drakes:entity/drake/roar_3",
+      "myth_drakes:entity/drake/roar_small",
+      "myth_drakes:entity/drake/roar_cave",
+      "myth_drakes:entity/drake/exhale"
+    ]
+  },
+  "drake_death": {
+    "subtitle": "sound.myth_drakes.drake_death",
+    "sounds": [
+      "myth_drakes:entity/drake/roar_big"
+    ]
+  }
+}

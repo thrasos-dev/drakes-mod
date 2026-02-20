@@ -1,0 +1,11 @@
+{
+  "category.myth_drakes": "Мітичні моби: Дракончики",
+  "entity.myth_drakes.drake": "Дракончик",
+  "item.myth_drakes.drake_spawn_egg": "Яйце виклику дракончика",
+  "sound.myth_drakes.drake_roar": "Drake roar",
+  "sound.myth_drakes.drake_death": "Drake death",
+  "config.screen.myth_drakes": "Параметри мітичних моб: Дракончики",
+  "config.myth_drakes.option.drakeHealth": "Здоров'я дракончика",
+  "config.myth_drakes.option.drakeAttackDamage": "Шкода від атаки дракончика",
+  "config.myth_drakes.option.drakeSpawnWeight": "Вага появи дракончика"
+}

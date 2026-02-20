@@ -1,0 +1,11 @@
+{
+  "category.myth_drakes": "神话生物: 龙兽",
+  "entity.myth_drakes.drake": "龙兽",
+  "item.myth_drakes.drake_spawn_egg": "龙兽刷怪蛋",
+  "sound.myth_drakes.drake_roar": "龙兽吼叫",
+  "sound.myth_drakes.drake_death": "龙兽死亡",
+  "config.screen.myth_drakes": "神话生物: 龙兽配置",
+  "config.myth_drakes.option.drakeHealth": "龙兽生命值",
+  "config.myth_drakes.option.drakeAttackDamage": "龙兽攻击伤害",
+  "config.myth_drakes.option.drakeSpawnWeight": "龙兽生成权重"
+}

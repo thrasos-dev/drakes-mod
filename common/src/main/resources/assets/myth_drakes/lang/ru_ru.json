@@ -1,0 +1,11 @@
+{
+  "category.myth_drakes": "Мистические существа: Драконы",
+  "entity.myth_drakes.drake": "Дракон",
+  "item.myth_drakes.drake_spawn_egg": "Яйцо призыва дракона",
+  "sound.myth_drakes.drake_roar": "Drake roar",
+  "sound.myth_drakes.drake_death": "Drake death",
+  "config.screen.myth_drakes": "Настройки Мистические существа: Драконы",
+  "config.myth_drakes.option.drakeHealth": "Здоровье дракона",
+  "config.myth_drakes.option.drakeAttackDamage": "Урон от атаки дракона",
+  "config.myth_drakes.option.drakeSpawnWeight": "Весовое значение появления дракона"
+}

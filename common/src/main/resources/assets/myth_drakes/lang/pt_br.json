@@ -1,0 +1,11 @@
+{
+  "category.myth_drakes": "Mobs of Mythology: Drakes",
+  "entity.myth_drakes.drake": "Draco",
+  "item.myth_drakes.drake_spawn_egg": "Ovo Gerador de Draco",
+  "sound.myth_drakes.drake_roar": "Rugido do Draco",
+  "sound.myth_drakes.drake_death": "Morte do Draco",
+  "config.screen.myth_drakes": "Opções do Mobs of Mythology: Drakes",
+  "config.myth_drakes.option.drakeHealth": "Vida do Draco",
+  "config.myth_drakes.option.drakeAttackDamage": "Dano de Ataque do Draco",
+  "config.myth_drakes.option.drakeSpawnWeight": "Taxa de Geração do Draco"
+}
